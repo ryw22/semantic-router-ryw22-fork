@@ -1,0 +1,9 @@
+UX & Doc Suggestions
+
+For User feedback integration:
+- Fill-in-the-blank forms: Click “Bug,” “Docs gap,” or “Feature ask,” and you get a simple form so you don’t forget important details (like version).
+- Have a command line that opens a pre-filled GitHub issue with diagnostic bundle.
+- Docs “Was this helpful?” link to Discussions + auto-tag the note for easy scanning of issue.
+
+Website Information Architecture suggestion:
+- Move "Quick Links" section up to top rather than near the bottom of documentation, so newcomers immediately see “Getting Started,” “Architecture,” “API Reference,” and “Model Training.”
